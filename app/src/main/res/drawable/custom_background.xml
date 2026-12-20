@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="640dp"
+    android:viewportWidth="360"
+    android:viewportHeight="640">
+
+    <!-- Dégradé de fond principal -->
+    <path
+        android:fillColor="#FFFA65"
+        android:pathData="M0 0H360V640H0z">
+        <gradient
+            android:type="linear"
+            android:startColor="#FFF9C4"
+            android:endColor="#FFECB3"
+            android:angle="45"/>
+    </path>
+
+    <!-- Forme organique moderne avec transparence -->
+    <path
+        android:fillAlpha="0.15"
+        android:fillColor="#FFD54F"
+        android:pathData="M-50 500q100 -80 230 -50q150 20 180 150q20 100 -50 150q-80 50 -200 30q-120 -20 -160 -80z"/>
+
+    <!-- Vagues dynamiques -->
+    <path
+        android:fillAlpha="0.25"
+        android:fillColor="#FFB300"
+        android:pathData="M0 420c80-60 160-100 240-80s120 120 120 200v100H0z"/>
+
+    <!-- Éléments géométriques modernes -->
+    <group android:scaleX="0.8" android:scaleY="0.8">
+        <path
+            android:fillColor="#FFEE58"
+            android:pathData="M300 100a40 40 0 1 1-80 0 40 40 0 0 1 80 0z"/>
+
+        <path
+            android:fillColor="#FFCA28"
+            android:pathData="M50 550L150 500 200 600z"
+            android:strokeWidth="2"
+            android:strokeColor="#FFA000"/>
+    </group>
+
+    <!-- Texture subtile -->
+    <path
+        android:fillAlpha="0.1"
+        android:fillColor="#FFFFFF"
+        android:pathData="M0 0h360v640q-40-20-80-40-40-20-80-20-40 0-80 20-40 20-80 40z"/>
+</vector>

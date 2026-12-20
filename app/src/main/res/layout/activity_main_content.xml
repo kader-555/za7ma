@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Contenu principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/custom_background"
+        android:orientation="vertical">
+
+        <!-- Toolbar  -->
+        <androidx.appcompat.widget.Toolbar
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_toolbar"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+            <ImageButton
+                android:id="@+id/menuButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/button_desc"
+                android:padding="8dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/menu" />
+
+            <TextView
+                android:id="@+id/ActivityTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:fontFamily="@font/crete_round"
+                android:gravity="center"
+                android:text="Home"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </androidx.appcompat.widget.Toolbar>
+
+        <RelativeLayout
+            android:id="@+id/relayout_dakar"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            style="@style/HighlightAnimation"
+            android:layout_margin="16dp"
+            android:background="@drawable/bg_gradient"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/logo_dakar"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="8dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/dakar_logo" />
+
+            <View
+                android:id="@+id/redCircle"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_alignStart="@id/logo_dakar"
+                android:layout_alignTop="@id/logo_dakar"
+                android:layout_marginStart="-5dp"
+                android:layout_marginTop="2dp"
+                android:background="@drawable/red_circle"
+                android:visibility="gone" />
+
+            <View
+                android:id="@+id/greenCircle"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_alignStart="@id/logo_dakar"
+                android:layout_alignTop="@id/logo_dakar"
+                android:layout_marginStart="-5dp"
+                android:layout_marginTop="2dp"
+                android:background="@drawable/green_circle"
+                android:visibility="gone" />
+
+            <!--Content Elements-->
+            <TextView
+                android:id="@+id/title_dakar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/logo_dakar"
+                android:layout_marginStart="16dp"
+                android:layout_toEndOf="@id/logo_dakar"
+                android:fontFamily="@font/crete_round"
+                android:text="Dakar"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/status_dakar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/title_dakar"
+                android:layout_alignStart="@id/title_dakar"
+                android:text="ouverte"
+                android:textColor="#00FF00"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/localisation_dakar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_dakar"
+                android:layout_alignStart="@id/title_dakar"
+                android:layout_marginTop="8dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/desc_localisation"
+                android:scaleType="centerInside"
+                android:src="@drawable/localisation" />
+
+            <ImageButton
+                android:id="@+id/favorite_dakar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_dakar"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_toEndOf="@id/localisation_dakar"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/desc_favorite"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_star_empty" />
+
+            <ImageButton
+                android:id="@+id/share_dakar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_dakar"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_toEndOf="@id/favorite_dakar"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/desc_share"
+                android:scaleType="centerInside"
+                android:src="@drawable/share_ic" />
+
+            <ImageButton
+                android:id="@+id/type_dakar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/desc_type"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_coffee" />
+
+            <ImageView
+                android:id="@+id/person_dakar"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_person" />
+
+            <TextView
+                android:id="@+id/nbPersons_dakar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_toStartOf="@+id/person_dakar"
+                android:text="5"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+        <!--chenab Resto-->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_margin="16dp"
+            style="@style/HighlightAnimation"
+            android:background="@drawable/bg_gradient"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/logo_chenab"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="8dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_chaneb" />
+
+            <View
+                android:id="@+id/greenCircle_chenab"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_alignStart="@id/logo_chenab"
+                android:layout_alignTop="@id/logo_chenab"
+                android:layout_marginStart="-5dp"
+                android:layout_marginTop="2dp"
+                android:background="@drawable/green_circle"
+                android:visibility="gone" />
+
+            <View
+                android:id="@+id/redCircle_chenab"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_alignStart="@id/logo_chenab"
+                android:layout_alignTop="@id/logo_chenab"
+                android:layout_marginStart="-5dp"
+                android:layout_marginTop="2dp"
+                android:background="@drawable/red_circle"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/title_chenab"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/logo_chenab"
+                android:layout_marginStart="16dp"
+                android:layout_toEndOf="@id/logo_chenab"
+                android:fontFamily="@font/crete_round"
+                android:text="Chaneb"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/status_chenab"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/title_chenab"
+                android:layout_alignStart="@id/title_chenab"
+                android:text="ouverte 24/24"
+                android:textColor="#0BFF0B"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/localisation_chenab"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_chenab"
+                android:layout_alignStart="@id/title_chenab"
+                android:layout_marginTop="8dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/desc_localisation"
+                android:scaleType="centerInside"
+                android:src="@drawable/localisation" />
+
+            <ImageButton
+                android:id="@+id/favorite_chenab"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_chenab"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_toEndOf="@id/localisation_chenab"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/desc_favorite"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_star_empty" />
+
+            <ImageButton
+                android:id="@+id/share_chenab"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_chenab"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_toEndOf="@id/favorite_chenab"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/desc_share"
+                android:scaleType="centerInside"
+                android:src="@drawable/share_ic" />
+
+            <ImageButton
+                android:id="@+id/type_chenab"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/desc_type"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_resto" />
+
+            <ImageView
+                android:id="@+id/person_chenab"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_person" />
+
+            <TextView
+                android:id="@+id/nb_of_persons_chenab"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_toStartOf="@+id/person_chenab"
+                android:text="18"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_margin="16dp"
+            style="@style/HighlightAnimation"
+            android:background="@drawable/bg_gradient"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/logo_switch"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="8dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_switch" />
+
+            <View
+                android:id="@+id/greenCircle_switch"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_alignStart="@id/logo_switch"
+                android:layout_alignTop="@id/logo_switch"
+                android:layout_marginStart="-5dp"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"
+                android:background="@drawable/green_circle" />
+            <View
+                android:id="@+id/redCircle_switch"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_alignStart="@id/logo_switch"
+                android:layout_alignTop="@id/logo_switch"
+                android:layout_marginStart="-5dp"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"
+                android:background="@drawable/red_circle" />
+
+            <TextView
+                android:id="@+id/title_switch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/logo_switch"
+                android:layout_marginStart="16dp"
+                android:layout_toEndOf="@id/logo_switch"
+                android:text="Switch"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/status_switch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/title_switch"
+                android:layout_alignStart="@id/title_switch"
+                android:text="ouverte "
+                android:textColor="#0BFF0B"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/localisation_switch"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_switch"
+                android:layout_alignStart="@id/title_switch"
+                android:layout_marginTop="8dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside"
+                android:src="@drawable/localisation"
+                android:contentDescription="@string/desc_localisation" />
+
+            <ImageButton
+                android:id="@+id/favorite_switch"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_switch"
+                android:layout_toEndOf="@id/localisation_switch"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_star_empty"
+                android:contentDescription="@string/desc_favorite" />
+
+            <ImageButton
+                android:id="@+id/share_switch"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_below="@id/status_switch"
+                android:layout_toEndOf="@id/favorite_switch"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside"
+                android:src="@drawable/share_ic"
+                android:contentDescription="@string/desc_share" />
+
+            <ImageButton
+                android:id="@+id/type_switch"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_coffee"
+                android:contentDescription="@string/desc_type" />
+
+            <ImageView
+                android:id="@+id/person_switch"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_person" />
+
+            <TextView
+                android:id="@+id/nb_of_persons_switch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_toStartOf="@+id/person_switch"
+                android:text="7"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>

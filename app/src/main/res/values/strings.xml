@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Za7ma</string>
+    <string name="button_desc">Menu principal</string>
+    <string name="desc_localisation">Localiser lendroit</string>
+    <string name="desc_favorite">Ajouter aux favoris</string>
+    <string name="desc_share">Partager</string>
+    <string name="desc_type">Type détablissement</string>
+    <string name="copyright_text">© 2024 Za7ma App. All rights reserved.</string>
+    <string name="facebook">Facebook</string>
+    <string name="linkedin">LinkedIn</string>
+    <string name="github">GitHub</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="app_info_text">Za7ma is your real-time crowd monitoring solution. Stay informed about crowd levels in your favorite places and make informed decisions about when to visit. Our app helps you avoid overcrowded spaces and find the perfect time for your activities.</string>
+</resources>
